@@ -207,8 +207,11 @@
         <div class="container">
             <div class="content">
                 <div class="image-box"><img draggable="false" src="./assets/images/contact.png" alt="Contact" /></div>
-                <form id="contact-form" action="send_email.php" method="POST">
+                <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
                     <div class="form-group">
+                        <input type="hidden" name="access_key" value="5e29f4e0-1d11-4bcf-8c70-90f2c89556fd">
+                        <input type="hidden" name="subject" value="New Portfolio Contact Message">
+                        <input type="hidden" name="redirect" value="https://isaac-dev-portfolio.vercel.app">
                         <div class="field"><input type="text" name="fullname" placeholder="Nom" required /><i
                                 class="fas fa-user"></i></div>
                         <div class="field"><input type="text" name="email" placeholder="Email" required /><i
