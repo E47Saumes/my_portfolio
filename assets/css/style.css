@@ -89,23 +89,34 @@ section {
   color: rgb(115, 3, 167);
 }
 
-header img {
-  margin: 10px;
-  margin-left: -10rem;
-  width: 10rem;
-  height: 5.5rem;
-  border-radius: 8px;
-  transition: 0.3s;
-  cursor: pointer;
-  /* text-align: center;
-  flex: 1 1 35rem; */
+
+header .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex-shrink:0;
 }
-header .logo {
-  margin-left: -19rem;
-  font-size: 1.9rem;
-  font-weight: 800;
-  text-decoration: none;
-  color: #0e2431;
+
+header .my_logo img{
+    width:60px;
+    height:60px;
+    margin:0;
+    border-radius:8px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+header .logo{
+    margin:0;
+    font-size:1.9rem;
+    font-weight:800;
+    text-decoration:none;
+    color:#0e2431;
+    white-space:nowrap;
+}
+
+header .logo:hover{
+    color:#0000ff;
 }
 header .logo i {
   font-size: 2.2rem;
@@ -120,7 +131,7 @@ header .navbar ul {
   align-items: center;
 }
 header .navbar li {
-  margin-left: 2.5rem;
+  margin-left: 1.8rem;
 }
 header .navbar ul li a {
   font-size: 1.57rem;
@@ -159,7 +170,7 @@ header .navbar ul li a:hover {
   color: rgb(24, 2, 63);
   display: none;
 }
-@media (max-width: 768px) {
+@media (max-width: 991px) {
   #menu {
     display: block;
   }
